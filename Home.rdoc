@@ -1,6 +1,6 @@
-## Instrucciones 
+== Instrucciones 
 
-## 1. Recursos
+== 1. Recursos
 * Visual studio 2022
 * Visual studio Code
 * SQL Server 
